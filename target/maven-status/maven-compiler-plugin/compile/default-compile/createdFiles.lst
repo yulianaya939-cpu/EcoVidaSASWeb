@@ -1,0 +1,4 @@
+com\ecovidasas\model\Cliente.class
+com\ecovidasas\config\ConexionBD.class
+com\ecovidasas\dao\ClienteDao.class
+com\ecovidasas\servlet\ClienteServlet.class
